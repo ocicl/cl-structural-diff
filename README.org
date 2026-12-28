@@ -4,6 +4,6 @@ Structural diff, patch, and three-way merge in portable Common Lisp without depe
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/thephoeron/cl-structural-diff.git  |
-| commit  | ca393d5                                                    |
+| commit  | bed70b4                                                    |
 | systems | cl-structural-diff                                        |
 |---------+------------------------------------------------------------|
